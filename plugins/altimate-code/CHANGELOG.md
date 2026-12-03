@@ -4,6 +4,10 @@ All notable changes to the Altimate Code Codex plugin are recorded here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+- `/altimate-code:rules` lists a skill or knowledge request sent back for changes as "changes requested", with the reviewer's comment and how to send it again.
+
 ## [1.4.0] — 2026-11-17
 
 - Add guided setup with an optional, explicitly chosen manual hooks installation.
